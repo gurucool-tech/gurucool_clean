@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://edugurucool.in/sitemap.xml
