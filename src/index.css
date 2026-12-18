@@ -1444,7 +1444,7 @@ article .prose,
 .foundation-card.is-primary { color: hsl(var(--gc-porcelain)); background: hsl(var(--gc-cobalt)); }
 .foundation-card > div { display: flex; justify-content: space-between; align-items: center; margin-bottom: clamp(3rem, 5vw, 5rem); }
 .foundation-card > div span { font-size: .7rem; font-weight: 800; letter-spacing: .08em; }
-.foundation-card svg { width: 1.55rem; height: 1.55rem; color: hsl(var(--gc-cobalt)); }
+.foundation-card svg { width: 24px; height: 24px; flex-shrink: 0; color: hsl(var(--gc-cobalt)); }
 .foundation-card.is-primary svg { color: hsl(var(--gc-lime)); }
 .foundation-card h3 { color: hsl(var(--gc-midnight)); font-size: clamp(1.25rem, 1.8vw, 1.65rem); font-weight: 760; letter-spacing: -.03em; }
 .foundation-card.is-primary h3 { color: hsl(var(--gc-porcelain)); }
